@@ -1,1 +1,7 @@
-# Nattural_No_Upto_n-C_language-Project
+#include<stdio.h>
+main()
+{
+	int i;
+	for(i=1;i<=10;i++)
+	printf("\n i is no of %d",i);
+}
